@@ -202,5 +202,10 @@ namespace Sistema_de_Notas_Escolares_POO
                 }
             }
         }
+
+        private void cmbMaterias_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

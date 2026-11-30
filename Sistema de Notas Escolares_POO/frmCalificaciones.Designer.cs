@@ -30,16 +30,16 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmCalificaciones));
             this.panel1 = new System.Windows.Forms.Panel();
+            this.cmbMaterias = new System.Windows.Forms.ComboBox();
+            this.dgvAlumno = new System.Windows.Forms.DataGridView();
+            this.txtCalificacionAlumno = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txtMateriaAlumno = new System.Windows.Forms.TextBox();
+            this.label2 = new System.Windows.Forms.Label();
             this.btnEliminar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
             this.btnAceptar = new System.Windows.Forms.Button();
-            this.dgvAlumno = new System.Windows.Forms.DataGridView();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.txtMateriaAlumno = new System.Windows.Forms.TextBox();
-            this.txtCalificacionAlumno = new System.Windows.Forms.TextBox();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.cmbMaterias = new System.Windows.Forms.ComboBox();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAlumno)).BeginInit();
             this.panel2.SuspendLayout();
@@ -58,6 +58,59 @@
             this.panel1.Size = new System.Drawing.Size(361, 351);
             this.panel1.TabIndex = 0;
             this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
+            // 
+            // cmbMaterias
+            // 
+            this.cmbMaterias.FormattingEnabled = true;
+            this.cmbMaterias.Location = new System.Drawing.Point(103, 236);
+            this.cmbMaterias.Name = "cmbMaterias";
+            this.cmbMaterias.Size = new System.Drawing.Size(135, 21);
+            this.cmbMaterias.TabIndex = 5;
+            this.cmbMaterias.SelectedIndexChanged += new System.EventHandler(this.cmbMaterias_SelectedIndexChanged);
+            // 
+            // dgvAlumno
+            // 
+            this.dgvAlumno.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvAlumno.Location = new System.Drawing.Point(3, 34);
+            this.dgvAlumno.Name = "dgvAlumno";
+            this.dgvAlumno.Size = new System.Drawing.Size(355, 150);
+            this.dgvAlumno.TabIndex = 0;
+            this.dgvAlumno.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvAlumno_CellContentClick);
+            // 
+            // txtCalificacionAlumno
+            // 
+            this.txtCalificacionAlumno.Location = new System.Drawing.Point(82, 279);
+            this.txtCalificacionAlumno.Multiline = true;
+            this.txtCalificacionAlumno.Name = "txtCalificacionAlumno";
+            this.txtCalificacionAlumno.Size = new System.Drawing.Size(263, 29);
+            this.txtCalificacionAlumno.TabIndex = 4;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(31, 236);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(45, 13);
+            this.label1.TabIndex = 1;
+            this.label1.Text = "Materia:";
+            // 
+            // txtMateriaAlumno
+            // 
+            this.txtMateriaAlumno.Location = new System.Drawing.Point(82, 190);
+            this.txtMateriaAlumno.Multiline = true;
+            this.txtMateriaAlumno.Name = "txtMateriaAlumno";
+            this.txtMateriaAlumno.Size = new System.Drawing.Size(263, 29);
+            this.txtMateriaAlumno.TabIndex = 3;
+            this.txtMateriaAlumno.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(12, 282);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(64, 13);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Calificacion:";
             // 
             // btnEliminar
             // 
@@ -101,50 +154,6 @@
             this.btnAceptar.UseVisualStyleBackColor = false;
             this.btnAceptar.Click += new System.EventHandler(this.btnAceptar_Click);
             // 
-            // dgvAlumno
-            // 
-            this.dgvAlumno.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvAlumno.Location = new System.Drawing.Point(3, 34);
-            this.dgvAlumno.Name = "dgvAlumno";
-            this.dgvAlumno.Size = new System.Drawing.Size(355, 150);
-            this.dgvAlumno.TabIndex = 0;
-            this.dgvAlumno.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvAlumno_CellContentClick);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(31, 236);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(45, 13);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Materia:";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(12, 282);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(64, 13);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "Calificacion:";
-            // 
-            // txtMateriaAlumno
-            // 
-            this.txtMateriaAlumno.Location = new System.Drawing.Point(82, 190);
-            this.txtMateriaAlumno.Multiline = true;
-            this.txtMateriaAlumno.Name = "txtMateriaAlumno";
-            this.txtMateriaAlumno.Size = new System.Drawing.Size(263, 29);
-            this.txtMateriaAlumno.TabIndex = 3;
-            this.txtMateriaAlumno.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
-            // 
-            // txtCalificacionAlumno
-            // 
-            this.txtCalificacionAlumno.Location = new System.Drawing.Point(82, 279);
-            this.txtCalificacionAlumno.Multiline = true;
-            this.txtCalificacionAlumno.Name = "txtCalificacionAlumno";
-            this.txtCalificacionAlumno.Size = new System.Drawing.Size(263, 29);
-            this.txtCalificacionAlumno.TabIndex = 4;
-            // 
             // panel2
             // 
             this.panel2.Controls.Add(this.btnAceptar);
@@ -154,14 +163,6 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(200, 199);
             this.panel2.TabIndex = 7;
-            // 
-            // cmbMaterias
-            // 
-            this.cmbMaterias.FormattingEnabled = true;
-            this.cmbMaterias.Location = new System.Drawing.Point(103, 236);
-            this.cmbMaterias.Name = "cmbMaterias";
-            this.cmbMaterias.Size = new System.Drawing.Size(135, 21);
-            this.cmbMaterias.TabIndex = 5;
             // 
             // frmCalificaciones
             // 

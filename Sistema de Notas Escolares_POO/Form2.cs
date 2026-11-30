@@ -47,10 +47,10 @@ namespace Sistema_de_Notas_Escolares_POO
                 }
             }
 
-            lblTotalAlumn.Text = alumnosUnicos.Count.ToString();
-            lblPromedioGeneral.Text = totalCalificaciones > 0
-                ? (sumaCalificaciones / totalCalificaciones).ToString("F2")
-                : "0.00";
+            //lblTotalAlumn.Text = alumnosUnicos.Count.ToString();
+            //lblPromedioGeneral.Text = totalCalificaciones > 0
+               // ? (sumaCalificaciones / totalCalificaciones).ToString("F2")
+                //: "0.00";
         }
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
