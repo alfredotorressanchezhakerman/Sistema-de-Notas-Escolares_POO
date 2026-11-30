@@ -29,12 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form2));
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.label2 = new System.Windows.Forms.Label();
-            this.lblPromedioGeneral = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.lblTotalAlumn = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
             this.btnSalir = new System.Windows.Forms.Button();
             this.btnEditar = new System.Windows.Forms.Button();
@@ -45,81 +39,10 @@
             this.btnNuevoAlumn = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
             this.dvgMenu = new System.Windows.Forms.DataGridView();
-            this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dvgMenu)).BeginInit();
             this.SuspendLayout();
-            // 
-            // panel1
-            // 
-            this.panel1.BackgroundImage = global::Sistema_de_Notas_Escolares_POO.Properties.Resources._39528156_child_blue_background_with_school_supplies_globe_paints_and_brushes_books_hand_drawn;
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.lblPromedioGeneral);
-            this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.lblTotalAlumn);
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Location = new System.Drawing.Point(3, 3);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(694, 100);
-            this.panel1.TabIndex = 0;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(202, 35);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(18, 25);
-            this.label2.TabIndex = 4;
-            this.label2.Text = "|";
-            // 
-            // lblPromedioGeneral
-            // 
-            this.lblPromedioGeneral.AutoSize = true;
-            this.lblPromedioGeneral.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.lblPromedioGeneral.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPromedioGeneral.Location = new System.Drawing.Point(428, 35);
-            this.lblPromedioGeneral.Name = "lblPromedioGeneral";
-            this.lblPromedioGeneral.Size = new System.Drawing.Size(25, 25);
-            this.lblPromedioGeneral.TabIndex = 3;
-            this.lblPromedioGeneral.Text = "0";
-            this.lblPromedioGeneral.Click += new System.EventHandler(this.lblPromedioGeneral_Click);
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(214, 35);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(208, 25);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Promedio General:";
-            // 
-            // lblTotalAlumn
-            // 
-            this.lblTotalAlumn.AutoSize = true;
-            this.lblTotalAlumn.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.lblTotalAlumn.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTotalAlumn.Location = new System.Drawing.Point(183, 35);
-            this.lblTotalAlumn.Name = "lblTotalAlumn";
-            this.lblTotalAlumn.Size = new System.Drawing.Size(25, 25);
-            this.lblTotalAlumn.TabIndex = 1;
-            this.lblTotalAlumn.Text = "0";
-            this.lblTotalAlumn.Click += new System.EventHandler(this.lblTotalAlumn_Click);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(10, 35);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(167, 25);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Total alumnos:\r\n";
             // 
             // panel2
             // 
@@ -260,16 +183,14 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.ClientSize = new System.Drawing.Size(699, 552);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panel2);
-            this.Controls.Add(this.panel1);
             this.Name = "Form2";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Sistema de Calificaciones Escolares";
             this.Load += new System.EventHandler(this.Form2_Load);
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dvgMenu)).EndInit();
@@ -278,11 +199,8 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Panel panel3;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.DataGridView dvgMenu;
         private System.Windows.Forms.Button btnNuevoAlumn;
         private System.Windows.Forms.Button btnSalir;
@@ -291,9 +209,5 @@
         private System.Windows.Forms.Button btnCalificaciones;
         private System.Windows.Forms.Button btnReportes;
         private System.Windows.Forms.Button btnMaterias;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label lblPromedioGeneral;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label lblTotalAlumn;
     }
 }

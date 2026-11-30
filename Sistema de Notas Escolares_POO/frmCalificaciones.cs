@@ -15,6 +15,7 @@ namespace Sistema_de_Notas_Escolares_POO
 {
     public partial class frmCalificaciones : Form
     {
+        private readonly string _rutaMaterias = Path.Combine(Application.StartupPath, "Materias.txt");
         private const string RutaArchivo = "Alumnos.txt";
         public frmCalificaciones()
         {
@@ -28,7 +29,11 @@ namespace Sistema_de_Notas_Escolares_POO
 
         private void btnCancelar_Click(object sender, EventArgs e)
         {
+            GuardarCalificaciones();
 
+            this.Close();
+            Form2 Regresar = new Form2();
+            Regresar.Show();
         }
 
         private void panel1_Paint(object sender, PaintEventArgs e)
@@ -39,6 +44,8 @@ namespace Sistema_de_Notas_Escolares_POO
         private void frmCalificaciones_Load(object sender, EventArgs e)
         {
             ConfigurarGrid();
+            ConfigurarComboMaterias();
+            CargarMateriasEnCombo();
             CargarCalificaciones();
         }
 
@@ -50,15 +57,6 @@ namespace Sistema_de_Notas_Escolares_POO
             dgvAlumno.Columns.Add("Materia", "Materia");
             dgvAlumno.Columns.Add("Calificacion", "Calificación");
         }
-        private void btnRegresar_Click(object sender, EventArgs e)
-        {
-            GuardarCalificaciones();
-
-            this.Close();
-            Form2 Regresar = new Form2();
-            Regresar.Show();
-        }
-
         private void CargarCalificaciones()
         {
             dgvAlumno.Rows.Clear();
@@ -73,6 +71,41 @@ namespace Sistema_de_Notas_Escolares_POO
                 {
                     dgvAlumno.Rows.Add(datos[0], datos[1], datos[2], datos[3]);
                 }
+            }
+        }
+
+        public void ActualizarMaterias()
+        {
+            CargarMateriasEnCombo();
+        }
+        private void ConfigurarComboMaterias()
+        {
+            cmbMaterias.DropDownStyle = ComboBoxStyle.DropDownList;
+        }
+
+        private void CargarMateriasEnCombo()
+        {
+            string materiaPrevia = cmbMaterias.SelectedItem?.ToString();
+            cmbMaterias.Items.Clear();
+
+            if (!File.Exists(_rutaMaterias)) return;
+
+            foreach (string linea in File.ReadAllLines(_rutaMaterias))
+            {
+                string materia = linea.Trim();
+                if (!string.IsNullOrWhiteSpace(materia) && !cmbMaterias.Items.Contains(materia))
+                {
+                    cmbMaterias.Items.Add(materia);
+                }
+            }
+
+            if (!string.IsNullOrWhiteSpace(materiaPrevia) && cmbMaterias.Items.Contains(materiaPrevia))
+            {
+                cmbMaterias.SelectedItem = materiaPrevia;
+            }
+            else if (cmbMaterias.Items.Count > 0)
+            {
+                cmbMaterias.SelectedIndex = 0;
             }
         }
 
@@ -110,19 +143,17 @@ namespace Sistema_de_Notas_Escolares_POO
 
             try
             {
-                // Validamos usando la clase Alumno (rango 0 a 10 y materia no vacía)
                 string mat = dgvAlumno.CurrentRow.Cells["Matricula"].Value.ToString();
                 string nom = dgvAlumno.CurrentRow.Cells["Nombre"].Value.ToString();
                 Alumno alumno = new Alumno(mat, nom);
-                alumno.AgregarCalificacion(txtMateriaAlumno.Text, calif);
+                alumno.AgregarCalificacion(cmbMaterias.Text, calif);
 
-                dgvAlumno.CurrentRow.Cells["Materia"].Value = txtMateriaAlumno.Text.Trim();
+                dgvAlumno.CurrentRow.Cells["Materia"].Value = cmbMaterias.Text.Trim();
                 dgvAlumno.CurrentRow.Cells["Calificacion"].Value = calif.ToString("F2");
 
                 GuardarCalificaciones();
                 MessageBox.Show("Calificación guardada con éxito.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                txtMateriaAlumno.Clear();
                 txtCalificacionAlumno.Clear();
             }
             catch (Exception ex)
@@ -149,7 +180,7 @@ namespace Sistema_de_Notas_Escolares_POO
         {
             if (e.RowIndex >= 0 && !dgvAlumno.Rows[e.RowIndex].IsNewRow)
             {
-                txtMateriaAlumno.Text = dgvAlumno.Rows[e.RowIndex].Cells["Materia"].Value?.ToString();
+                cmbMaterias.Text = dgvAlumno.Rows[e.RowIndex].Cells["Materia"].Value?.ToString();
                 txtCalificacionAlumno.Text = dgvAlumno.Rows[e.RowIndex].Cells["Calificacion"].Value?.ToString();
             }
         }
