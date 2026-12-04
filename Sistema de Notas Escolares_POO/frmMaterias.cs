@@ -13,7 +13,10 @@ namespace Sistema_de_Notas_Escolares_POO
 {
     public partial class frmMaterias : Form
     {
-        private readonly string _rutaMaterias = Path.Combine(Application.StartupPath, "Materias.txt");
+        private readonly string rutaMaterias = Path.Combine(
+            AppDomain.CurrentDomain.BaseDirectory,
+            "Materias.txt"
+        );
         private const string RutaMaterias = "Materias.txt";
         public frmMaterias()
         {
