@@ -45,15 +45,15 @@
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.panel1.BackColor = System.Drawing.Color.Transparent;
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel1.Controls.Add(this.btnAceptar);
             this.panel1.Controls.Add(this.txtNuevaMateria);
             this.panel1.Controls.Add(this.btnCancelar);
             this.panel1.Controls.Add(this.label2);
-            this.panel1.Location = new System.Drawing.Point(12, 13);
+            this.panel1.Location = new System.Drawing.Point(21, 43);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(288, 193);
+            this.panel1.Size = new System.Drawing.Size(277, 163);
             this.panel1.TabIndex = 0;
             // 
             // btnAceptar
@@ -63,7 +63,7 @@
             this.btnAceptar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAceptar.Image = ((System.Drawing.Image)(resources.GetObject("btnAceptar.Image")));
             this.btnAceptar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnAceptar.Location = new System.Drawing.Point(147, 101);
+            this.btnAceptar.Location = new System.Drawing.Point(140, 82);
             this.btnAceptar.Name = "btnAceptar";
             this.btnAceptar.Size = new System.Drawing.Size(136, 53);
             this.btnAceptar.TabIndex = 15;
@@ -73,7 +73,8 @@
             // 
             // txtNuevaMateria
             // 
-            this.txtNuevaMateria.Location = new System.Drawing.Point(13, 44);
+            this.txtNuevaMateria.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(43)))), ((int)(((byte)(48)))), ((int)(((byte)(51)))));
+            this.txtNuevaMateria.Location = new System.Drawing.Point(4, 37);
             this.txtNuevaMateria.Multiline = true;
             this.txtNuevaMateria.Name = "txtNuevaMateria";
             this.txtNuevaMateria.Size = new System.Drawing.Size(236, 29);
@@ -86,7 +87,7 @@
             this.btnCancelar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCancelar.Image = ((System.Drawing.Image)(resources.GetObject("btnCancelar.Image")));
             this.btnCancelar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnCancelar.Location = new System.Drawing.Point(3, 101);
+            this.btnCancelar.Location = new System.Drawing.Point(-1, 82);
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(138, 53);
             this.btnCancelar.TabIndex = 16;
@@ -98,6 +99,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Tai Le", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.SystemColors.AppWorkspace;
             this.label2.Location = new System.Drawing.Point(59, 11);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(145, 23);
@@ -110,7 +112,7 @@
             this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnEliminar.Image = ((System.Drawing.Image)(resources.GetObject("btnEliminar.Image")));
             this.btnEliminar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnEliminar.Location = new System.Drawing.Point(165, 245);
+            this.btnEliminar.Location = new System.Drawing.Point(165, 247);
             this.btnEliminar.Name = "btnEliminar";
             this.btnEliminar.Size = new System.Drawing.Size(127, 49);
             this.btnEliminar.TabIndex = 17;
@@ -120,8 +122,10 @@
             // 
             // listMaterias
             // 
+            this.listMaterias.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(43)))), ((int)(((byte)(48)))), ((int)(((byte)(51)))));
+            this.listMaterias.ForeColor = System.Drawing.SystemColors.InactiveBorder;
             this.listMaterias.FormattingEnabled = true;
-            this.listMaterias.Location = new System.Drawing.Point(3, 40);
+            this.listMaterias.Location = new System.Drawing.Point(3, 43);
             this.listMaterias.Name = "listMaterias";
             this.listMaterias.Size = new System.Drawing.Size(289, 199);
             this.listMaterias.TabIndex = 14;
@@ -131,7 +135,8 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Tai Le", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(43, 8);
+            this.label1.ForeColor = System.Drawing.SystemColors.AppWorkspace;
+            this.label1.Location = new System.Drawing.Point(43, 17);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(203, 23);
             this.label1.TabIndex = 11;
@@ -139,15 +144,15 @@
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.panel2.BackColor = System.Drawing.Color.Transparent;
             this.panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel2.Controls.Add(this.btnEditar);
             this.panel2.Controls.Add(this.btnEliminar);
             this.panel2.Controls.Add(this.label1);
             this.panel2.Controls.Add(this.listMaterias);
-            this.panel2.Location = new System.Drawing.Point(318, 13);
+            this.panel2.Location = new System.Drawing.Point(318, 25);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(298, 315);
+            this.panel2.Size = new System.Drawing.Size(298, 303);
             this.panel2.TabIndex = 18;
             // 
             // btnEditar
@@ -157,9 +162,9 @@
             this.btnEditar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEditar.Image = ((System.Drawing.Image)(resources.GetObject("btnEditar.Image")));
             this.btnEditar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnEditar.Location = new System.Drawing.Point(23, 245);
+            this.btnEditar.Location = new System.Drawing.Point(23, 247);
             this.btnEditar.Name = "btnEditar";
-            this.btnEditar.Size = new System.Drawing.Size(136, 53);
+            this.btnEditar.Size = new System.Drawing.Size(136, 49);
             this.btnEditar.TabIndex = 15;
             this.btnEditar.Text = "Editar";
             this.btnEditar.UseVisualStyleBackColor = false;
@@ -169,10 +174,13 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::Sistema_de_Notas_Escolares_POO.Properties.Resources._39528156_child_blue_background_with_school_supplies_globe_paints_and_brushes_books_hand_drawn;
+            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(628, 337);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
+            this.DoubleBuffered = true;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "frmMaterias";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Administrar Materias";

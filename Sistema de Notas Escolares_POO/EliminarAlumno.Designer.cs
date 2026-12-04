@@ -114,6 +114,7 @@
             this.BackgroundImage = global::Sistema_de_Notas_Escolares_POO.Properties.Resources._39528156_child_blue_background_with_school_supplies_globe_paints_and_brushes_books_hand_drawn;
             this.ClientSize = new System.Drawing.Size(557, 450);
             this.Controls.Add(this.panel1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "EliminarAlumno";
             this.Text = "EliminarAlumno";
             this.Load += new System.EventHandler(this.EliminarAlumno_Load);
